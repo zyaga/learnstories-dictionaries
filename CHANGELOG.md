@@ -7,8 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.0.2] - 2026-02-21nn### ChangednKorean bug fixn
-## [1.0.1] - 2026-02-10nn### ChangednInitial release setup.n
+## [1.0.3] - 2026-12-11
+
+### Fixed
+- Korean (`ko.db`): definitions are plain prose, senses separated by `; `. The v1.0.2
+  `ko.db` still held KRDICT's Python list literals (`['…', '…']`) in about 90% of
+  entries; the clean build had been uploaded as `korean.db` instead. Rebuilt from KRDICT
+  with the parser fix: 48,780 entries, `\xa0` escapes decoded, two entries with no
+  definition dropped. Only `ko` changes; the other five dictionaries stay at v1.0.2.
+
+## [1.0.2] - 2026-02-21
+
+### Changed
+- Korean bug fix
+
+## [1.0.1] - 2026-02-10
+
+### Changed
+- Initial release setup.
 ## [1.0.0] - 2026-02-10
 
 ### Added

@@ -4,7 +4,7 @@ Open-source dictionary files for the LearnStories language learning app.
 
 ## Current Version
 
-**v1.0.0** (2026-02-10)
+**v1.0.3** (2026-12-11)
 
 ## Included Dictionaries
 
@@ -12,7 +12,7 @@ Open-source dictionary files for the LearnStories language learning app.
 |----------|------|------|---------|--------|---------|
 | Japanese | ja.db | 77MB | 180K | JMdict (EDRDG) | CC BY-SA 4.0 |
 | Chinese | zh.db | 27MB | 120K | CC-CEDICT | CC BY-SA 3.0 |
-| Korean | ko.db | 8.6MB | 45K | KRDICT (NIKL) | CC BY-SA |
+| Korean | ko.db | 8.0MB | 49K | KRDICT (NIKL) | CC BY-SA |
 | Spanish | es.db | 96MB | 256K | Wiktionary | CC BY-SA |
 | Italian | it.db | 74MB | 198K | Kaikki.org | CC BY-SA |
 | Russian | ru.db | 9.8MB | 87K | OpenRussian | CC BY-SA 4.0 |

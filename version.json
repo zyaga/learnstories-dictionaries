@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.2",
-  "publishedAt": "2026-02-22T01:28:24Z",
+  "version": "1.0.3",
+  "publishedAt": "2026-12-11T21:59:47Z",
   "dictionaries": {
     "ja": {
       "version": "1.0.2",
@@ -22,13 +22,13 @@
       "entries": 120384
     },
     "ko": {
-      "version": "1.0.2",
-      "sizeBytes": 8642560,
-      "url": "https://github.com/zyaga/learnstories-dictionaries/releases/download/v1.0.2/ko.db",
-      "md5": "fae82d73dfb3d1cb9edf39b8f12625c8",
-      "lastModified": "2026-02-22T01:28:24Z",
+      "version": "1.0.3",
+      "sizeBytes": 8380416,
+      "url": "https://github.com/zyaga/learnstories-dictionaries/releases/download/v1.0.3/ko.db",
+      "md5": "781cb54053a2d373e43014becfec7a3d",
+      "lastModified": "2026-12-11T21:59:47Z",
       "source": "KRDICT (NIKL) CC BY-SA",
-      "entries": 45230
+      "entries": 48780
     },
     "es": {
       "version": "1.0.2",
